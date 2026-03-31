@@ -28,12 +28,6 @@
 
 ---
 <!-- 💻 GitHub Stats & Streak -->
-<p align="center">
-  <img 
-    src="https://gh-readme-profile.vercel.app/api?username=Pranesh-Raghu&theme=github_dark_tritanopia&border_radius=15&hide_border=true&bg_color=0D1117" 
-    alt="GitHub Stats"
-  />
-  <br>
   <img 
     src="https://streak-stats.demolab.com?user=Pranesh-Raghu&theme=github-dark-blue&hide_border=true&background=0D1117" 
     alt="GitHub Streak"
